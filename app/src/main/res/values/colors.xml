@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+
+    <color name="app_background">#E8DAB2</color> <color name="card_surface">#F8F4EC</color>    <color name="text_main">#2C2C2C</color>       <color name="text_sub">#5C3A21</color>        <color name="button_aesthetic">#5C3A21</color> </resources>
